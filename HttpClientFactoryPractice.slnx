@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="HttpClientFactoryPractice.Api/HttpClientFactoryPractice.Api.csproj" />
+  <Project Path="HttpClientFactoryPractice.Console/HttpClientFactoryPractice.Console.csproj" />
+  <Project Path="HttpClientFactoryPractice.Db/HttpClientFactoryPractice.Db.csproj" />
+</Solution>
